@@ -26,7 +26,7 @@ successfully cloned an existing repository
 
 Adding file to a project
 
-
+https://github.com/priyanka0697/Web/blob/main/document/file%20added%20and%20commit.png
 
 File added in GitHub desktop and commit file to project.
 
