@@ -2,7 +2,7 @@ Welcome to the Web wiki!
 
 Installing GitHub and Web Strom IDE
 
-
+![](https://github.com/priyanka0697/Web/blob/main/document/intro.PNG)
 
 Created account in https://github.com/
 
