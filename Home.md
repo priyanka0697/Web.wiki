@@ -1,5 +1,11 @@
 Welcome to the Web wiki!
 
+Installing GitHub and Web Strom IDE
+
+
+
+Created account in https://github.com/
+
 Create a new repository.
 
 ![](https://github.com/priyanka0697/Web/blob/main/document/create%20repo.png)
