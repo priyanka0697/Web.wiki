@@ -20,13 +20,23 @@ successfully cloned an existing repository
 
 Adding file to a project
 
-File added in GitHub desktop and commit file to project
+
+
+File added in GitHub desktop and commit file to project.
+
+![](https://github.com/priyanka0697/Web/blob/main/document/file%20added.png)
 
 Push file to the cloud.
 
+![](https://github.com/priyanka0697/Web/blob/main/document/push%20file.png)
+
 Checking file on cloud.
 
+![](https://github.com/priyanka0697/Web/blob/main/document/file%20added%20to%20cloud.png)
+
 Creating an account using UMKC id in Web Storm IDE.
+
+![](https://github.com/priyanka0697/Web/blob/main/document/created%20ws%20accnt.png)
 
 Installing Web Storm IDE desktop.
 
@@ -42,7 +52,7 @@ Creating a new project in web storm.
 
 Created a new project.
 
-
+![](https://github.com/priyanka0697/Web/blob/main/document/create%20project%20ws.png)
 
 Create a new .html file to the project.
 
