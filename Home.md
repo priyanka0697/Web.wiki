@@ -23,6 +23,7 @@ Installed GitHub desktop and sign in with the created account
 ![](https://github.com/priyanka0697/Web/blob/main/document/installed%20gh%20desk.png)
 
 successfully cloned an existing repository
+![](https://github.com/priyanka0697/Web/blob/main/document/clone%20repo.png)
 
 Adding file to a project
 
