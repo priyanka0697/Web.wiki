@@ -18,12 +18,21 @@ Install GitHub Desktop
 
 ![](https://github.com/priyanka0697/Web/blob/main/document/gh%20install.png)
 
-Installed GitHub desktop and sign in with the created account
+Installed GitHub desktop and sign in with the created account - Cloning an project
 
 ![](https://github.com/priyanka0697/Web/blob/main/document/installed%20gh%20desk.png)
 
 successfully cloned an existing repository
+
 ![](https://github.com/priyanka0697/Web/blob/main/document/clone%20repo.png)
+
+Project cloned to local repository
+
+![](https://github.com/priyanka0697/Web/blob/main/document/repo%20clonec.png)
+
+Project files on the local machine
+
+![](https://github.com/priyanka0697/Web/blob/main/document/files%20.png)
 
 Adding file to a project
 
@@ -41,9 +50,11 @@ Checking file on cloud.
 
 ![](https://github.com/priyanka0697/Web/blob/main/document/file%20added%20to%20cloud.png)
 
-Creating an account using UMKC id in Web Storm IDE.
+Creating an account using UMKC student ID in WebStorm IDE.
 
 ![](https://github.com/priyanka0697/Web/blob/main/document/created%20ws%20accnt.png)
+
+
 
 Installing Web Storm IDE desktop.
 
