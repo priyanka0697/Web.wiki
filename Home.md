@@ -55,7 +55,6 @@ Creating an account using UMKC student ID in WebStorm IDE.
 ![](https://github.com/priyanka0697/Web/blob/main/document/created%20ws%20accnt.png)
 
 
-
 Installing Web Storm IDE desktop.
 
 ![](https://github.com/priyanka0697/Web/blob/main/document/ws%20desk%20install.png)
@@ -82,11 +81,17 @@ Run the current .html file and see the result.
 
 Create a branch for repository name it as First Branch and make the required changes and then make pull request.
 
+![](https://github.com/priyanka0697/Web/blob/main/document/branch%20compare%20and%20pull.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/document/branch%20pull%20request.PNG)
+
 Create an issue on repository and submit the issue.
 
-Now sync the local repositories to the remote repository.
+![](https://github.com/priyanka0697/Web/blob/main/document/issue%20demo.png)
 
-Fork a repository by clicking on fork icon and that will be added to our account.
+Fork a repository by clicking on fork icon by taking the link from Lesson1 and that will be added to our account.
+
+![](https://github.com/priyanka0697/Web/blob/main/document/fork.PNG)
 
 
 
