@@ -6,35 +6,35 @@ Installing GitHub and Web Strom IDE
 
 Created account in https://github.com/
 
-Create a new repository.
+GitHub - Create a new repository.
 
 ![](https://github.com/priyanka0697/Web/blob/main/document/create%20repo.png)
 
-Repository Created
+GitHub - Repository Created
 
 ![](https://github.com/priyanka0697/Web/blob/main/document/repo%20created.png)
 
-Install GitHub Desktop
+Github - Install GitHub Desktop
 
 ![](https://github.com/priyanka0697/Web/blob/main/document/gh%20install.png)
 
-Installed GitHub desktop and sign in with the created account - Cloning an project
+GitHub - Installed GitHub desktop and sign in with the created account - Cloning an project
 
 ![](https://github.com/priyanka0697/Web/blob/main/document/installed%20gh%20desk.png)
 
-successfully cloned an existing repository
+GitHub - Successfully cloned an existing repository
 
 ![](https://github.com/priyanka0697/Web/blob/main/document/clone%20repo.png)
 
-Project cloned to local repository
+GitHub - Project cloned to local repository
 
 ![](https://github.com/priyanka0697/Web/blob/main/document/repo%20clonec.png)
 
-Project files on the local machine
+GitHub - Project files on the local machine
 
 ![](https://github.com/priyanka0697/Web/blob/main/document/files%20.png)
 
-Adding file to a project
+GitHub - Adding file to a project
 
 ![](https://github.com/priyanka0697/Web/blob/main/document/file%20added%20and%20commit.png)
 
@@ -50,7 +50,7 @@ Checking file on cloud.
 
 ![](https://github.com/priyanka0697/Web/blob/main/document/file%20added%20to%20cloud.png)
 
-Creating an account using UMKC student ID in WebStorm IDE.
+WebStorm - Creating an account using UMKC student ID in WebStorm IDE.
 
 ![](https://github.com/priyanka0697/Web/blob/main/document/created%20ws%20accnt.png)
 
