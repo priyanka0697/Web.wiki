@@ -80,6 +80,16 @@ Run the current .html file and see the result.
 
 ![](https://github.com/priyanka0697/Web/blob/main/document/run%20html%20file.png)
 
+Create a branch for repository name it as First Branch and make the required changes and then make pull request.
+
+Create an issue on repository and submit the issue.
+
+Now sync the local repositories to the remote repository.
+
+Fork a repository by clicking on fork icon and that will be added to our account.
+
+
+
 
 
 
