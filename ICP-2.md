@@ -19,7 +19,9 @@ Output:
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%202/documentation/TO2.PNG)
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%202/documentation/TO3.PNG)
 
-CSS TASK
+TASK 2: GOOGLE HOME PAGE - HTML 
+
+
 
 
 
