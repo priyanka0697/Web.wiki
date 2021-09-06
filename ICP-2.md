@@ -8,3 +8,18 @@ In this ICP, I've created an HTML page task1.html. While creating the page, I ha
 SCREENSHOTS:
  
 Code Snippet:
+![](https://github.com/priyanka0697/Web/blob/main/ICP%202/documentation/IC1.PNG)
+![](https://github.com/priyanka0697/Web/blob/main/ICP%202/documentation/IC2.PNG)
+![](https://github.com/priyanka0697/Web/blob/main/ICP%202/documentation/IC3.PNG)
+![](https://github.com/priyanka0697/Web/blob/main/ICP%202/documentation/IC4.PNG)
+![](https://github.com/priyanka0697/Web/blob/main/ICP%202/documentation/IC5.PNG)
+
+Output:
+![](https://github.com/priyanka0697/Web/blob/main/ICP%202/documentation/TO1.PNG)
+![](https://github.com/priyanka0697/Web/blob/main/ICP%202/documentation/TO2.PNG)
+![](https://github.com/priyanka0697/Web/blob/main/ICP%202/documentation/TO3.PNG)
+
+CSS TASK
+
+
+
