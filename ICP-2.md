@@ -21,6 +21,11 @@ Output:
 
 TASK 2: GOOGLE HOME PAGE - HTML 
 
+In this task, I have used both HTML and CSS. I've taken the HTML code from Web_Lesson2 and executed the code using WebStorm2. I've included the icons for notification and also, the profile picture at the corner of the page. Moreover, below the google search bar, I have added the recently opened tabs of Google and included the links, when clicked on it, redirects to the source page.
+
+Code Snippit:
+
+
 
 
 
