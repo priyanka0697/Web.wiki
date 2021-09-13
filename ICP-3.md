@@ -42,10 +42,11 @@ Task2: HTML: Create a page that looks like the below mockup.
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%203/RWD%20Task/SampleImages/BootStrapMockup.JPG)
 
-Downloaded the source code from given zip file. Included bootstrap files and bootstrap links in html file for adding responsiveness to the webpage. Added "Rambla" font to make the webpage look similar as shown in the mockup
+I extracted the source code from the provided zip file. Bootstrap files and links were included in the html file to make the webpage more responsive. To make the webpage look like the mockup, I used the "Rambla" typeface.
 
 HTML CODE:
-I used the "center-block" class to adjust the image to the middle of the page, as shown in the mockup, with the supplied width and height. I've added project links to my ICP folders, which will lead you to my github.
+
+In this code, With the specified width and height, I used the "center-block" class to adjust the image to the middle of the page, as shown in the mockup. Project links have been added to my ICP folders, which will take you to my github.
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%203/RWD%20Task/SampleImages/RWDH1.PNG)
 
@@ -54,7 +55,7 @@ I used the "center-block" class to adjust the image to the middle of the page, a
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%203/RWD%20Task/SampleImages/RWDH3.PNG)
 
 CSS CODE:
-Basic CSS was inserted because the most of them are already covered in the bootstrap files. For different photos and font-family, I simply added & height.
+A Basic CSS was inserted because most of them are already covered in the bootstrap files. For different photos and font-family, I simply added & height.
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%203/RWD%20Task/SampleImages/RWDS1.PNG)
 
@@ -75,6 +76,8 @@ Basic CSS was inserted because the most of them are already covered in the boots
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%203/RWD%20Task/SampleImages/RWDS9.PNG)
 
 OUTPUT SCREENSHOTS:
+
+The below are the Final output and various snippets with various screen widths to demonstrate responsiveness.
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%203/RWD%20Task/SampleImages/RWDoutput1.PNG)
 
