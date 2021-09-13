@@ -2,7 +2,7 @@ Web_ICP3
 
 Task1: Build the game of rock paper scissors using JavaScript.
 
-HTML File: HTML gives the basic structure of the game. styles.css file is linked in the head tag which will be used for styling the HTML. script.js is linked at the bottom of the page to prevent any errors while loading the page and it will also increase the website response time.
+HTML File: HTML is the code that is used to structure a web page and its content game. styles.css file is linked in the head tag which will be used for styling the HTML. script.js is linked at the bottom of the page to prevent any errors while loading the page and it will also increase the website response time.
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%203/Game/RPSH1.PNG)
 
