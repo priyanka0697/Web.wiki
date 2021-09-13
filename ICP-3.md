@@ -40,7 +40,7 @@ The below are the different scenarios of the game.
 
 Task2: HTML: Create a page that looks like the below mockup.
 
-https://github.com/priyanka0697/Web/blob/main/ICP%203/RWD%20Task/SampleImages/BootStrapMockup.JPG
+![](https://github.com/priyanka0697/Web/blob/main/ICP%203/RWD%20Task/SampleImages/BootStrapMockup.JPG)
 
 Downloaded the source code from given zip file. Included bootstrap files and bootstrap links in html file for adding responsiveness to the webpage. Added "Rambla" font to make the webpage look similar as shown in the mockup
 
