@@ -2,13 +2,15 @@ Web_ICP3
 
 Task1: Build the game of rock paper scissors using JavaScript.
 
-HTML File: HTML is the code that is used to structure a web page and its content game. styles.css file is linked in the head tag which will be used for styling the HTML. script.js is linked at the bottom of the page to prevent any errors while loading the page and it will also increase the website response time.
+HTML Code: HTML is the code that is used to structure a web page and its content game. The head tag links to an index.css file that will be used to style the HTML. index.js is linked towards the page to prevent any issues when loading the page and to improve the website response time.
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%203/Game/RPSH1.PNG)
 
+The title is shown on the screen using a header tag. A div contains three buttons that the user can use to provide input: rock, paper, and scissors.
+
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%203/Game/RPSH2.PNG)
 
-CSS FILE: 
+CSS Code: CSS is a programming language for describing the appearance of Web pages, such as colors, layout, and fonts. It enables the presentation to be adapted to many types of devices, such as huge displays, tiny screens, and printers.
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%203/Game/RPSS1.PNG)
 
@@ -16,15 +18,19 @@ CSS FILE:
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%203/Game/RPSS3.PNG)
 
-JAVASCRIPT FILE:
+JAVASCRIPT Code: It is used both on the client-side and server-side that allows you to make web pages interactive. For developing this web page and to know the clicked button the IDs are linked in HTML, I created three variables called rock_div, paper_div, and scissors_div. The if-else function is used by the computer to make a decision.
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%203/Game/RPSJ1.PNG)
+
+I wrote multiple alternatives for winning the user, losing the user, and when both the user and the computer hit the same then it will be a tie. Finally, based on the conditions in the if-else expression, it calls the appropriate method called win(), loss(), or tie() and displays the alert popup.
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%203/Game/RPSJ2.PNG)
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%203/Game/RPSJ3.PNG)
 
 OUTPUT SCREENSHOTS:
+
+The below are the different scenarios of the game.
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%203/Game/RPSOUTPUT1.PNG)
 
