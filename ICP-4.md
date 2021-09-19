@@ -1,0 +1,34 @@
+OVERVIEW
+Introduction into object-oriented JavaScript and jQuery
+
+TASK 1 (Hover Image)
+For task 1, Use JavaScript to complete the task
+When the user mouse hovers over an image, it should change the empty frame with the relevant images and text.
+
+CODE SNIPPETS:
+
+HTML CODE:
+![](https://github.com/priyanka0697/Web/blob/main/ICP%204/Hover/H1.PNG)
+
+CSS CODE:
+![](https://github.com/priyanka0697/Web/blob/main/ICP%204/Hover/C1.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%204/Hover/C2.PNG)
+
+JAVASCRIPT CODE:
+![](https://github.com/priyanka0697/Web/blob/main/ICP%204/Hover/J1.PNG)
+
+OUTPUT SCREENSHOT:
+![](https://github.com/priyanka0697/Web/blob/main/ICP%204/Hover/O1.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%204/Hover/O2.png)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%204/Hover/O3.png)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%204/Hover/O4.png)
+
+TASK 2 (Github User Finder):
+For task 2, Create a web page that allows the user to search for a GitHub user
+Displays the following user's account details
+Name, ID, Profile picture,Link to the user's account
+Extra: Add any additional details or design page.
