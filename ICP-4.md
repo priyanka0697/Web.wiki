@@ -1,4 +1,5 @@
 OVERVIEW
+
 Introduction into object-oriented JavaScript and jQuery
 
 TASK 1 (Hover Image)
@@ -32,3 +33,37 @@ For task 2, Create a web page that allows the user to search for a GitHub user
 Displays the following user's account details
 Name, ID, Profile picture,Link to the user's account
 Extra: Add any additional details or design page.
+
+CODE SNIPPETS:
+
+HTML CODE:
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%204/GitHubUserFinder/H1.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%204/GitHubUserFinder/H2.PNG)
+
+STYLING CODE:
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%204/GitHubUserFinder/C1.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%204/GitHubUserFinder/C2.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%204/GitHubUserFinder/C3.PNG)
+
+JAVASCRIPT CODE:
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%204/GitHubUserFinder/J1.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%204/GitHubUserFinder/J2.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%204/GitHubUserFinder/J3.PNG)
+
+OUTPUT SCREENSHOTS : 
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%204/GitHubUserFinder/O1.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%204/GitHubUserFinder/O2.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%204/GitHubUserFinder/O3.PNG)
+
+
