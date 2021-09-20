@@ -10,7 +10,6 @@ CODE SNIPPETS:
 
 HTML CODE:
 
-The undo function restores the original image.
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%204/Hover/H1.PNG)
 
@@ -22,7 +21,7 @@ CSS CODE:
 
 JAVASCRIPT CODE:
 
-Method generally provides the update of the image and text when the mouse is hovered. Using jquery, I created update and undo functions to replace the image with an appropriate image when you hover over it.
+Using jquery, I created update and undo functions to replace the image with an appropriate image when you hover over it. The update Method generally provides the update of the image and text when the mouse is hovered. The undo function is used to restore the original image.
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%204/Hover/J1.PNG)
 
