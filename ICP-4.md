@@ -10,6 +10,7 @@ CODE SNIPPETS:
 
 HTML CODE:
 
+I have downloaded the given dump file of code which consists of HTML and CSS.
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%204/Hover/H1.PNG)
 
