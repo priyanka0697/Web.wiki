@@ -9,17 +9,27 @@ When the user mouse hovers over an image, it should change the empty frame with 
 CODE SNIPPETS:
 
 HTML CODE:
+
+The undo function restores the original image.
+
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%204/Hover/H1.PNG)
 
 CSS CODE:
+
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%204/Hover/C1.PNG)
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%204/Hover/C2.PNG)
 
 JAVASCRIPT CODE:
+
+Method generally provides the update of the image and text when the mouse is hovered. 
+
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%204/Hover/J1.PNG)
 
 OUTPUT SCREENSHOT:
+
+Below are the all the scenario of image mouse hover
+
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%204/Hover/O1.PNG)
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%204/Hover/O2.png)
