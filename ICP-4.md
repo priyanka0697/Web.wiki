@@ -22,15 +22,18 @@ CSS CODE:
 
 JAVASCRIPT CODE:
 
-Method generally provides the update of the image and text when the mouse is hovered. 
+Method generally provides the update of the image and text when the mouse is hovered. Using jquery, I created update and undo functions to replace the image with an appropriate image when you hover over it.
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%204/Hover/J1.PNG)
 
 OUTPUT SCREENSHOT:
 
-Below are the all the scenario of image mouse hover
+Below are the all the scenario of image mouse hover.
+The original output when mouse isn't hovered
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%204/Hover/O1.PNG)
+
+When the mouse is hovered over an image it changes as follows:
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%204/Hover/O2.png)
 
@@ -48,6 +51,8 @@ CODE SNIPPETS:
 
 HTML CODE:
 
+The below function makes an XMLHTTP request and gets the data from an API.
+
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%204/GitHubUserFinder/H1.PNG)
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%204/GitHubUserFinder/H2.PNG)
@@ -61,6 +66,8 @@ STYLING CODE:
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%204/GitHubUserFinder/C3.PNG)
 
 JAVASCRIPT CODE:
+
+This function fetches the data when a username is found. And if not it pops up an alert message
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%204/GitHubUserFinder/J1.PNG)
 
