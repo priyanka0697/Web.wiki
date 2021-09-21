@@ -79,7 +79,7 @@ OUTPUT SCREENSHOTS :
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%204/GitHubUserFinder/O1.PNG)
 
-![](https://github.com/priyanka0697/Web/blob/main/ICP%204/GitHubUserFinder/O2.PNG)
+![](https://github.com/priyanka0697/Web/blob/main/ICP%204/GitHubUserFinder/Capture.PNG)
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%204/GitHubUserFinder/O3.PNG)
 
