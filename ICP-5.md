@@ -14,4 +14,7 @@ If possible, combine both the To-do and Countdown Timer in a single application.
 
 3. The user inputs a certain date in the countdown timer job, and we calculate the difference between that date and today's date using the date function of javascript, splitting the difference into days, hours, minutes, and seconds.
 
-4.The HTML for both the application and todos is contained in the todos.html file. The CSS is contained in CSS. todos.ts is the typescript file that describes the application's behavior. It includes functions such as savetimer, savetodo, removetodo, toogletodocomplete, and getcountdown that are used in the program.
+4. The HTML for both the application and todos is contained in the todos.html file. The CSS is contained in CSS. todos.ts is the typescript file that describes the application's behavior. It includes functions such as savetimer, savetodo, removetodo, toogletodocomplete, and getcountdown that are used in the program.
+
+*TASK 1*
+Initially, I have downloaded the given dump file.
