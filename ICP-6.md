@@ -17,18 +17,25 @@ To run application, navigate through source folder in command prompt and run ng-
 Application will open browser to http://localhost:4200/ where you can view page
 
 Task 1
+
 Create another application in Angular using EDAMAM API to search and display recipes
 UI displays recipes name, serving size, calories, diet type, and list of ingredients
+
 Task 2
+
 Create an application in Angular using Foursquare API to display nearby restaurants
 UI displays restaurant name, location and link to map
 
 *Foursquare API*
 
 Create an application in Angular which displays nearby restaurants (Hint: Use Foursquare API)
+
 *EDAMAM API*
+
 Create an application in Angular which displays recipes (Hint: Use EDAMAM API)If possible, combine both the APIs in a single application. (Given starter code has both together. Change the UI if you are going to use thiscode)
+
 *Source Code:*
+
 Initially i have created the accounts in both foursquare API, and EDAMAM API and generated the secret Id and keys for both the API's.
 
 Foursquare API is used to return a list of venues near the current location matching a search term.
