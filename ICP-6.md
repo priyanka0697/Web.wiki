@@ -1,4 +1,5 @@
 *ICP - 6*
+
 *Foursquare API*
 Create an application in Angular which displays nearby restaurants (Hint: Use Foursquare API)
 *EDAMAM API*
