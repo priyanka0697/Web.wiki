@@ -1,5 +1,3 @@
-*ICP - 6*
-
 Introduction to routers, services, HTTP, and RESTful APIs in Angular. We will be using 2 APIs called Foursquare and EDAMAM in our application.
 
 Foursquare API
