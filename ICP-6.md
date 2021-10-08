@@ -45,3 +45,5 @@ UI displays restaurant name, location and link to map
 *I have placed the ID's and keys generated for both the API's in environment.ts file and imported this file into seearch-recipe.ts file a type script file which determines the behavior of the web application.
 
 *I have used the source code provided in the class and written logic in the angular file to get information from Foursquare and EDAMAM API's and i have also changed my HTML code and its corresponding CSS for the application.
+
+*SCREENSHOTS*
