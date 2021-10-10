@@ -46,4 +46,39 @@ UI displays restaurant name, location and link to map
 
 *I have used the source code provided in the class and written logic in the angular file to get information from Foursquare and EDAMAM API's and i have also changed my HTML code and its corresponding CSS for the application.
 
-*SCREENSHOTS*
+* CODE SCREENSHOTS:* 
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP-6/images/1.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP-6/images/2.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP-6/images/5.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP-6/images/3.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP-6/images/4.PNG)
+
+*OUTPUT SCREENSHOTS:*
+
+The below is the frond-end interface for the two applications built as a single application. Here the user needs to enter the "Recipe or Food name" and specify the location and he will get a list of "Restaurants" and "Recipes" for that particular search item.
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP-6/images/o1.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP-6/images/o2.PNG)
+
+Search without giving any specific place gives result of recipes only
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP-6/images/o7.PNG)
+
+Recipes include name, serving, calories, diet type, and list of ingredients
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP-6/images/o4.PNG)
+
+Search for recipe along with location gives you results of recipes and restaurants where you can dine-in.
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP-6/images/o5.PNG)
+
+If you click on map icon, you will be given direction to that location
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP-6/images/o6.PNG)
+
