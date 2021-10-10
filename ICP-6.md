@@ -1,6 +1,6 @@
 *Overview*
 
-Introduction to routers, services, HTTP, and RESTful APIs in Angular. We will be using 2 APIs called Foursquare and EDAMAM in our application.
+In Angular, we will learn about routers, services, HTTP, and RESTful APIs. In our application, we will use the Foursquare and EDAMAM APIs.
 
 *Foursquare API
 
@@ -36,15 +36,15 @@ UI displays restaurant name, location and link to map
 
 *Source Code:*
 
-*Initially i have created the accounts in both foursquare API, and EDAMAM API and generated the secret Id and keys for both the API's.
+*I first created accounts in both the foursquare API and the EDAMAM API, as well as the secret Ids and keys for both APIs.
 
-*Foursquare API is used to return a list of venues near the current location matching a search term.
+*The Foursquare API is utilized to retrieve a list of nearby establishments that match a search phrase.
 
-*EDAMAM API let's us to integrate recipes for a user specified dish into our web application.
+*We can integrate recipes for a user-specified food into our web application using the EDAMAM API.
 
-*I have placed the ID's and keys generated for both the API's in environment.ts file and imported this file into seearch-recipe.ts file a type script file which determines the behavior of the web application.
+*I saved the IDs and keys created for both APIs in the environment.ts file and imported it into search-recipe.ts, a type script file that controls the web application's behavior.
 
-*I have used the source code provided in the class and written logic in the angular file to get information from Foursquare and EDAMAM API's and i have also changed my HTML code and its corresponding CSS for the application.
+*To collect information from the Foursquare and EDAMAM APIs, I used the source code given in the class and wrote logic in the angular file, as well as changing my HTML code and its related CSS for the application.
 
 *GIT REPOSITORY* 
 
@@ -64,7 +64,7 @@ https://github.com/priyanka0697/Web/tree/main/ICP-6
 
 *OUTPUT SCREENSHOTS:*
 
-The below is the frond-end interface for the two applications built as a single application. Here the user needs to enter the "Recipe or Food name" and specify the location and he will get a list of "Restaurants" and "Recipes" for that particular search item.
+The frond-end interface for the two applications that were combined into one is shown below. The user must enter the "Recipe or Food name" and the location, and he will be presented with a list of "Restaurants" and "Recipes" for that specific search item.
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP-6/images/o1.PNG)
 
