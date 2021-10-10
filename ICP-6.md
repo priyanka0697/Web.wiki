@@ -68,6 +68,8 @@ The frond-end interface for the two applications that were combined into one is 
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP-6/images/o1.PNG)
 
+The below is the search receipe page.
+
 ![](https://github.com/priyanka0697/Web/blob/main/ICP-6/images/o2.PNG)
 
 Search without giving any specific place gives result of recipes only
