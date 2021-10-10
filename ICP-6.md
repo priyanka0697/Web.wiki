@@ -46,6 +46,10 @@ UI displays restaurant name, location and link to map
 
 *I have used the source code provided in the class and written logic in the angular file to get information from Foursquare and EDAMAM API's and i have also changed my HTML code and its corresponding CSS for the application.
 
+*GIT REPOSITORY* 
+
+https://github.com/priyanka0697/Web/tree/main/ICP-6
+
 * CODE SCREENSHOTS:* 
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP-6/images/1.PNG)
