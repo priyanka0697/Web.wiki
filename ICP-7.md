@@ -8,6 +8,13 @@ MongoDB, Express.js, Node.jsand MEAN stack
 In the above use case, implement update and delete functionality (user should able to update the book details and delete the book from the database.
 Note:Change the UI if you are going to use the given code.
 
+<h2>Introduction to MEAN stack</h2>
+
+To run application, navigate through source folder in command prompt
+Start Mongo Server (https://www.mongodb.com/)
+Install node modules (npm install in command prompt)
+Application will open browser to http://localhost:3000/ where you can view page
+
 <h1>Source Code:</h1>
 *First, I have installed the MongoDB and node.js as mentioned and downloaded the source code from the link provided.
 
