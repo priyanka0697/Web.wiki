@@ -1,15 +1,24 @@
-MobileICP1: Developing simple login applications for Android
+*MobileICP1:Developing simple login applications for Android*
 
-Lesson Overview:
+Name: Sai Durga Devi Priyanka Kunala
+
+Email: pspdm6@umssytem.edu
+
+ICP Report: https://github.com/priyanka0697/Web/wiki/ICP-8-MOBILE
+
+ICP Video: https://umsystem.hosted.panopto.com/Panopto/Pages/Auth/Access.aspx?delivery=1d91fcb7-4bd7-4e3f-80b6-adcc005e7456
+GitHub (Sourcecode): https://github.com/priyanka0697/Web/tree/main/ICP%208%20MOBILE
+
+*Lesson Overview:*
 Android is a mobile platform/OS that uses a modified version of the Linux kernel. It was initially developed by Android Inc., a firm later purchased by Google. It allows developers to write managed code in the Java language, controlling the device via Google-developed Java libraries. Today, we will learn how to create, build, run and debug a program in AndroidStudio
 
-Use Case Description:
+*Use Case Description:*
 Hello World program for AndroidOS
 
-Programming Elements:
+*Programming Elements:*
 Basics of Android (Activity)
 
-In Class Programming (ICP):
+*In Class Programming (ICP):*
 Simple Login:
 Create a basic login application
 
@@ -25,7 +34,7 @@ d. Create the 'LOGOUT' buttonin welcome screen
 
 e. When clicked on 'LOGOUT' button, the screen should navigate to login screen
 
-Source Code:
+*Source Code:*
 
 *In this ICP we were asked to create an Android application for Login page using Android Studio where the user need to enter the username and password and, when he clicks on the login button the application should redirect to a welcome screen.
 
