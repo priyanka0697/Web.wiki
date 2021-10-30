@@ -47,3 +47,29 @@ Both the buildpizza and main activity are added to the manifest so that intents 
 
 getOrderSummaryMessage and calculatePrice functions are important for processing the user inputs to calculate the price of the pizza based on which toppings options have their checkboxes checked. For this app, here changes were made to these functions and some other parts to change the source code (for coffee ordering) to pizza ordering app and add additional options for toppings.
 
+
+
+
+
+
+
+
+
+## PART2: SUMMARY (buildpizza.java.activity_buildpizza.xml)
+The activity_buildpizza.xml has the UI for the main activity and the buildpizza.java has the logic. When you click the summary button on main activity you come to summary activity and the onCreate is called. In onCreate, an intent is used to get the data shared from the main page order form. This data is displayed by setting a text view with the data. Clicking the go to order button on the summary page calls the goToOrder function in the java file. It uses an explicit intent to switch back to the main activity. The main activity will be cleared because we are not saving state in this ICP.
+
+
+
+
+
+
+## PART3: EMAIL (Email Client Page-Order.java, activity_final.xml)
+Back on the main activity, when you click the submit button, sendEmail is called. Send email takes some input values like name, email, and the summary mentioned before to create a string that can be parsed into the address, subject, and body portions of the email. This string is used with an implicit intent to switch from the main activity, open any email client, and start an email with address, subject, and body filled out with the shared data.
+
+
+
+## Output:
+### Below are the outputs:
+
+
+
