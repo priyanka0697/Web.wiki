@@ -8,7 +8,6 @@ Basics of Android (Activity)
 
 ## In Class Programming (ICP):
 My Pizza: Pizza ordering app
-
 1. Understand the starter code given for ordering coffee and make a simple mobile application to order a pizza with the following requirements.
 
 a.The main activity should look as below (make suitable changes for the pizza ordering app!).
