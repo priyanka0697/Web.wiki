@@ -33,13 +33,13 @@ e.When clicked on the 'ORDER' button, an option to send an email with the summar
 
 * I dragged and dropped the required fields (example: customer name, buttons, checkboxes, radio buttons) into the layout that will be displayed on the Mobile Application into the layout and constrained them so that all of the fields are properly aligned on the application in all of the XML files.
 
-* The code for the application's welcome page, which includes a 'buy now' button, is shown below. When we click on that button, we'll be sent to a new page with the pizza menu.
+* The code for the application's welcome page, which includes a 'order' button, is shown below. When we click on that button, we'll be sent to a new page with the pizza menu.
 
-* The pizza menu code found in orderpage.java is shown below. First, I defined certain variables that will be utilized in the program, and then I tested to see if the customer name field is empty. If it is blank, a text message will appear asking the customer to fill up the customer name field when they click the 'order' or summary buttons.
+* The pizza menu code found in mainactivity.java is shown below. First, I defined certain variables that will be utilized in the program, and then I tested to see if the customer name field is empty. If it is blank, a text message will appear asking the customer to fill up the customer name field when they click the 'order' or summary buttons.
 
 * Then, based on the toppings chosen by the client, I computed the pricing of the pizza and displayed all of the details in an email that can be sent to the consumer when the order button on the Pizza menu page is clicked. When the order button was pressed, I used an implicit intent for the Email feature.
 
-* I've also added the quantity option, which allows you to choose the number of pizzas and their sizes (Regular and large).
+* I've also added the quantity option, which allows you to choose the number of pizzas and their sizes (4 inch and 6 inch).
 
 * When the user selects the summary button, the application will open to a new screen with all of the customer preferences for preparing the pizza.
 
@@ -48,7 +48,7 @@ The activity_main.xml has the UI for the main activity and the MainActivity.java
 
 The pizzaActivity and main activities are both included in the manifest, allowing intentions to move between them and transmit data between them. submitOrder is a function called by the button summary. To move to the summary activity and send data from the input form and the getOrderSummaryMessage function to the summary page, you use an explicit intent in the function.
 
-The functions getOrderSummaryMessage and calculatePrice are crucial for processing user inputs and calculating the price of the pizza based on which topping options have their checkboxes ticked. Changes were made to these routines and other portions of the program to convert the original code (for coffee ordering) to a pizza ordering app and add more topping possibilities.
+The functions SummaryActivity and calculatePrice are crucial for processing user inputs and calculating the price of the pizza based on which topping options have their checkboxes ticked. Changes were made to these routines and other portions of the program to convert the original code (for coffee ordering) to a pizza ordering app and add more topping possibilities.
 
 ![](https://github.com/priyanka0697/Web/blob/main/Mobile-ICP2/MyOrder/Screenshots/S1.PNG) 
 
@@ -67,7 +67,7 @@ The functions getOrderSummaryMessage and calculatePrice are crucial for processi
 
 
 ## PART2: SUMMARY (SummaryActivity.java, activity_summary.xml)
-The main activity's UI is in activity buildpizza.xml, and the logic is in buildpizza.java. When you click the summary button on the main activity, you are taken to the summary activity, where the onCreate function is invoked. An intent is used in onCreate to collect the data from the main page order form. Setting a text view with the data displays the information. The goToOrder function in the java code is called when you click the go to order button on the summary page. To return to the primary action, it utilizes an express intent. Because we are not saving state in this ICP, the main activity will be cleared.
+The main activity's UI is in activity pizzaActivity.xml, and the logic is in pizzaActivity.java. When you click the summary button on the main activity, you are taken to the summary activity, where the onCreate function is invoked. Intent is used to collect the data from the main page order form. Setting a text view with the data displays the information. The goToOrder function in the java code is called when you click the go to order button on the summary page. To return to the primary action, it utilizes an express intent. Because we are not saving state in this ICP, the main activity will be cleared.
 
 ![](https://github.com/priyanka0697/Web/blob/main/Mobile-ICP2/MyOrder/Screenshots/S7.PNG)
 
@@ -81,7 +81,7 @@ When you click the submit button on the main activity, sendEmail is invoked. Sen
 
 ![](https://github.com/priyanka0697/Web/blob/main/Mobile-ICP2/MyOrder/Screenshots/S5.PNG)
 
-![](https://github.com/priyanka0697/Web/blob/main/Mobile-ICP2/MyOrder/Screenshots/S5.PNG)
+
 
 
 ## Output:
