@@ -1,6 +1,6 @@
 # MobileICP2: Creating an Application for Pizza Order
 
-## TEAM : 
+## TEAM :  42
 
 ## PARTNER NAME: VANDANA MADDI
 
