@@ -1,5 +1,9 @@
 # MobileICP2: Creating an Application for Pizza Order
 
+## TEAM : 
+
+## PARTNER NAME: VANDANA MADDI
+
 ## Lesson Overview:
 In this ICP, We use everything we learned about views, layouts, and intentions to create a pizza ordering app. The main page containing the pizza order form is included in the app. It accepts the user's inputs (there are alerts for some high and low quantity values) and transmits that data to the summary activity using an explicit intent when the summary button is clicked. We go to the summary activity page, where the intent is used to display the shared data, and the go-to order button returns you to the main page's new order form. Fill it out again, then click the submit button on the main activity to send the summary information to any email client using implicit intent.
 
