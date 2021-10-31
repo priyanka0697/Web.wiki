@@ -95,11 +95,10 @@ When you click the submit button on the main activity, sendEmail is invoked. Sen
 ![](https://github.com/priyanka0697/Web/blob/main/Mobile-ICP2/MyOrder/Screenshots/3.PNG)
 
 
-# Mobile_ICP10
-
-```
 ICP Report: https://github.com/priyanka0697/Web/wiki/ICP-9-MOBILE
-ICP Video: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=cb3bff4f-2e2a-42ff-a574-add2007583eb
+
+ICP Video: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=cb3bff4f-2e2a-42ff-a574-add2007583eb 
+
 GitHub (Sourcecode): https://github.com/priyanka0697/Web/tree/main/Mobile-ICP2/MyOrder
 
 
