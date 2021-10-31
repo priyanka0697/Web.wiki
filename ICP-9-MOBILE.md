@@ -86,13 +86,13 @@ When you click the submit button on the main activity, sendEmail is invoked. Sen
 
 ## Output:
 ### Below are the outputs:
-![](https://github.com/priyanka0697/Web/blob/main/Mobile-ICP2/MyOrder/Screenshots/O1.PNG)  ![](https://github.com/priyanka0697/Web/blob/main/Mobile-ICP2/MyOrder/Screenshots/O2.PNG)
+![](https://github.com/priyanka0697/Web/blob/main/Mobile-ICP2/MyOrder/Screenshots/1.PNG)  ![](https://github.com/priyanka0697/Web/blob/main/Mobile-ICP2/MyOrder/Screenshots/1.PNG)
 
 
-![](https://github.com/priyanka0697/Web/blob/main/Mobile-ICP2/MyOrder/Screenshots/O3.PNG)   ![](https://github.com/priyanka0697/Web/blob/main/Mobile-ICP2/MyOrder/Screenshots/O4.PNG)
+![](https://github.com/priyanka0697/Web/blob/main/Mobile-ICP2/MyOrder/Screenshots/2.PNG)  ![](https://github.com/priyanka0697/Web/blob/main/Mobile-ICP2/MyOrder/Screenshots/O4.PNG)
 
 
-![](https://github.com/priyanka0697/Web/blob/main/Mobile-ICP2/MyOrder/Screenshots/O5.PNG)
+![](https://github.com/priyanka0697/Web/blob/main/Mobile-ICP2/MyOrder/Screenshots/3.PNG)
 
 
 
