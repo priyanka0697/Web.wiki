@@ -1,4 +1,4 @@
-# Mobile-ICP3 : Developing earthquake information application.
+# # # Mobile-ICP3 : Developing earthquake information application.
 
 ## Lesson Overview:
 This lesson helps in understanding some important aspects of android such as fetching JSON data from APIs, parsing the JSON data, handling errors, using the Async Task Class and some Java elements along with usage of List View.
