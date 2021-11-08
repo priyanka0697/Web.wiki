@@ -115,5 +115,13 @@ We can click on any of the item in above screenshot then it will be redirected t
 The USGS contains interactive maps when we click on them it will provide us with the co-ordinates of earthquake location.
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP10-priyanka0697/blob/main/EarthquakeApp/screenshots/Capture4.PNG)
 
+------------------------------------------------------------------------------------------------------------------------------------------
+
+ICP 10 report: https://github.com/priyanka0697/Web/wiki/ICP-10---MOBILE
+
+ICP 10 Video: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f14fcd8b-2c4f-4640-832b-adda0058bc8d
+
+ICP 10 Source: https://github.com/UMKC-APL-WebMobileProgramming/ICP10-priyanka0697
+
 
 
