@@ -103,10 +103,14 @@ Just added one line to be able to make network calls and use API.
 
 ## Outputs:
 The below are the output screenshots of the application showing the list of all the earthquakes that are reported recently.
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP10-priyanka0697/blob/main/EarthquakeApp/screenshots/Capture1.PNG)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP10-priyanka0697/blob/main/EarthquakeApp/screenshots/Capture2.PNG)
 
 We can click on any of the item in above screenshot then it will be redirected to the below screenshot page providing more information about that particular earthquake item.
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP10-priyanka0697/blob/main/EarthquakeApp/screenshots/Capture3.PNG)
 
 The USGS contains interactive maps when we click on them it will provide us with the co-ordinates of earthquake location.
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP10-priyanka0697/blob/main/EarthquakeApp/screenshots/Capture4.PNG)
 
 
 
