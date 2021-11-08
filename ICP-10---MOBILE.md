@@ -42,7 +42,7 @@ Below is the Earthquake class file describing an Earthquake object (used for eac
 
 
 
-
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP10-priyanka0697/blob/main/EarthquakeApp/screenshots/Capture12.PNG)
 
 
 The Main Activity, EarthquakeActivity uses an AsyncTask to make a network call to the API to get the earthquake info/Earthquake objects (by calling queryUtils) for a given URL and to update the user interface with that data and an Adapter.
@@ -63,7 +63,7 @@ Done in QueryUtils.java
 I make a new URL object and use HttpURLConnection object to make a GET request to it. I send a message to log if the response for the request was not successful AKA 200.
 
 
-
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP10-priyanka0697/blob/main/EarthquakeApp/screenshots/Capture6.PNG)
 
 
 
@@ -73,7 +73,7 @@ Done in QueryUtils.java
 I take information from the open URL Connection as a stream and add each line of information to a StringBuilder object. I store the StringBuilder as a string.
 
 
-
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP10-priyanka0697/blob/main/EarthquakeApp/screenshots/Capture5.PNG)
 
 ## TODO3: Parse the jsonResponse string obtained in step 2 above into JSONObject to extract the values of "mag","place","time","url"for every earth quake and create corresponding Earthquake objects with them. Add each earthquake object to the list(earthquakes) and return it.
 Done in QueryUtils.java
@@ -81,7 +81,7 @@ Done in QueryUtils.java
 I turn the string into a JSON object and for each earthquake, I parse the Earthquake object/list item values by using the API documentation. All the earthquakes are in "features" and each earthquake has the needed values in "properties". I use the values to make the Earthquake objects and add them to a List that is returned.
 
 
-
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP10-priyanka0697/blob/main/EarthquakeApp/screenshots/Capture7.PNG)
 
 ## TODO4: Create a new intent to view the earthquake URI. Send the intent to launch a new activity.
 Done in EarthquakeActivity.java
@@ -89,7 +89,7 @@ Done in EarthquakeActivity.java
 Added an implicit intent to launch a browser page looking up the URL associated with the Earthquake object/list item. If the intent does not work, I use Toast and the log to send a message.
 
 
-
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP10-priyanka0697/blob/main/EarthquakeApp/screenshots/Capture8.PNG)
 
 
 ## TODO5: Add internet permission.
@@ -97,8 +97,11 @@ Done in AndroidManifest.xml
 
 Just added one line to be able to make network calls and use API.
 
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP10-priyanka0697/blob/main/EarthquakeApp/screenshots/Capture9.PNG)
 
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP10-priyanka0697/blob/main/EarthquakeApp/screenshots/Capture10.PNG)
 
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP10-priyanka0697/blob/main/EarthquakeApp/screenshots/Capture11.PNG)
 
 
 ## Outputs:
