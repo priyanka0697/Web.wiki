@@ -18,7 +18,7 @@ If possible, combine both the To-do and Countdown Timer in a single application.
 
 SOURCE CODE LINK : https://github.com/priyanka0697/Web/tree/main/ICP%205 
 
-##TASK 1 :
+## TASK 1 :
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%205/SCREENSHOTS/app1.PNG)
 
