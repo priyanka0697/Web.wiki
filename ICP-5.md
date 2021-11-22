@@ -1,4 +1,11 @@
 # In Class Programming (ICP):
+
+###  ICP Group 42
+### Name: Priyanka Kunala 
+### Email: pdm6@umsystem.edu
+### Partner Name: Vandana Maddi
+### Partner email: vmndk@umsystem.edu
+
 ## To-do application:
 Develop a basic to-do list application using Angular (not AngularJS)elements which are discussed and used in Use Case
 
@@ -36,11 +43,11 @@ Write functions to add, delete and complete tasks in to-do application
 
 Overall application of todo list and countdown timer.
 
-![](https://github.com/priyanka0697/Web/blob/main/ICP%205/SCREENSHOTS/output1.PNG)
+
 
 Adding of task in todo list(new tasks gets added at the end of the list)
 
-![](https://github.com/priyanka0697/Web/blob/main/ICP%205/SCREENSHOTS/outputaddtask.PNG)
+
 
 Completed task in todo list(represent as strike if task is completed)
 
