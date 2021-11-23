@@ -39,24 +39,6 @@ Write functions to add, delete and complete tasks in to-do application
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%205/SCREENSHOTS/appts1.PNG)
 
-## OUTPUT:
-
-Overall application of todo list and countdown timer.
-
-
-
-Adding of task in todo list(new tasks gets added at the end of the list)
-
-
-
-Completed task in todo list(represent as strike if task is completed)
-
-![](https://github.com/priyanka0697/Web/blob/main/ICP%205/SCREENSHOTS/deletetaskoutput.png)
-
-Deleting task in todo list(task completely removed from list)
-
-![](https://github.com/priyanka0697/Web/blob/main/ICP%205/SCREENSHOTS/deletetaskopt.PNG)
-
 ## TASK 2:
 
 ![](https://github.com/priyanka0697/Web/blob/main/ICP%205/SCREENSHOTS/timercss.PNG)
@@ -69,10 +51,17 @@ Deleting task in todo list(task completely removed from list)
 
 ## OUTPUT:
 
-Countdown timer starts running by default
+Overall application of todo list and countdown timer.
 
-![](https://github.com/priyanka0697/Web/blob/main/ICP%205/SCREENSHOTS/countdownoutput.PNG)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-priyanka0697/blob/main/WEB-ICP5/Documentation/op1.PNG)
 
-We can also custom select date using date picker.
+Adding of task in todo list(new tasks gets added at the end of the list)
 
-![](https://github.com/priyanka0697/Web/blob/main/ICP%205/SCREENSHOTS/countdowncoustmize.png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-priyanka0697/blob/main/WEB-ICP5/Documentation/op2.PNG)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-priyanka0697/blob/main/WEB-ICP5/Documentation/op3.PNG)
+
+Deleting task in todo list(task completely removed from the list)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-priyanka0697/blob/main/WEB-ICP5/Documentation/op4.PNG)
+
