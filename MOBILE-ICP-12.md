@@ -49,7 +49,7 @@ We can change the fields with correct information and click on the update button
 
 Then I have performed the delete operation by clicking on the delete button.
 
-Firebase:
+## Firebase:
 Open the use case 'Firebase' provided in source code and understand how the control flows from source code to UI
 
 Add ANY ONE OF THE following functionalities to the app:
@@ -71,3 +71,5 @@ Once we sign in into the application we can save our name and phone number.
 If we forgot our password 'forgot password' option can be used to send necessary details for changing the password to the user.
 
 Code Screenshot:
+
+
