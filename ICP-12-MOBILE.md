@@ -100,9 +100,9 @@ If we forgot our password 'forgot password' option can be used to send necessary
 
 ![](https://github.com/priyanka0697/Web/blob/main/Mobile%20ICP-12/Snips/Snips/FirebaseSignin.PNG)
 
-![](https://github.com/priyanka0697/Web/blob/main/Mobile%20ICP-12/Snips/Snips/Forgotpwd.PNG)
-
 ![](https://github.com/priyanka0697/Web/blob/main/Mobile%20ICP-12/Snips/Snips/Firebasecreation.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/Mobile%20ICP-12/Snips/Snips/Forgotpwd.PNG)
 
 ![](https://github.com/priyanka0697/Web/blob/main/Mobile%20ICP-12/Snips/Snips/mail.PNG)
 
