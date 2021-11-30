@@ -70,6 +70,44 @@ Once we sign in into the application we can save our name and phone number.
 
 If we forgot our password 'forgot password' option can be used to send necessary details for changing the password to the user.
 
-Code Screenshot:
+## Code Screenshot:
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP12-priyanka0697/blob/main/Snips/Snips/Capture1.PNG)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP12-priyanka0697/blob/main/Snips/Snips/Capture2.PNG)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP12-priyanka0697/blob/main/Snips/Snips/Capture3.PNG)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP12-priyanka0697/blob/main/Snips/Snips/Capture4.PNG)
+
+## Output: 
+
+![](https://github.com/priyanka0697/Web/blob/main/Mobile%20ICP-12/Snips/Snips/Snip1.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/Mobile%20ICP-12/Snips/Snips/Snip2.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/Mobile%20ICP-12/Snips/Snips/Snip3.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/Mobile%20ICP-12/Snips/Snips/Creating.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/Mobile%20ICP-12/Snips/Snips/Created.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/Mobile%20ICP-12/Snips/Snips/Updated.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/Mobile%20ICP-12/Snips/Snips/Deleted.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/Mobile%20ICP-12/Snips/Snips/Firebaseweb.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/Mobile%20ICP-12/Snips/Snips/FirebaseSignin.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/Mobile%20ICP-12/Snips/Snips/Forgotpwd.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/Mobile%20ICP-12/Snips/Snips/Firebasecreation.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/Mobile%20ICP-12/Snips/Snips/mail.PNG)
+
+
+
+
 
 
