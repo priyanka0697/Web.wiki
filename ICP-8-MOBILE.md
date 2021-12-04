@@ -77,4 +77,20 @@ When I set up the main UI, I also actually set up the home UI. I put a button ye
 Output:
 I executed all the files above including the GUI and the logic, and I got to see my app work in the emulator (screenshots below). The screenshots below show all the functions of the app.
 
+![](https://github.com/priyanka0697/Web/blob/main/ICP%208%20MOBILE/Snips/Snip1.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%208%20MOBILE/Snips/Snip2.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%208%20MOBILE/Snips/Snip3.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%208%20MOBILE/Snips/Snip4.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%208%20MOBILE/Snips/Snip5.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%208%20MOBILE/Snips/Snip6.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%208%20MOBILE/Snips/Snip7.PNG)
+
+![](https://github.com/priyanka0697/Web/blob/main/ICP%208%20MOBILE/Snips/Snip8.PNG)
+
 
