@@ -48,7 +48,11 @@ Application will open browser to http://localhost:3000/ where you can view page
 
 ## OUTPUT SCREENSHOTS:
 
+The home page will be displayed like below with an create new book icon and displays the created books.
+
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip9.PNG)
+
+Create a book form
 
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip10.PNG)
 
@@ -59,5 +63,7 @@ Application will open browser to http://localhost:3000/ where you can view page
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip13.PNG)
 
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip14.PNG)
+
+After deleting and editing, Database view
 
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip16.PNG)
