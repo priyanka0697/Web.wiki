@@ -28,3 +28,34 @@ Application will open browser to http://localhost:3000/ where you can view page
 
 *Finally, I have changed the UI for the library management system application.
 
+## CODE SCREENSHOTS:
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip1.PNG)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip2.PNG)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip3.PNG)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip4.PNG)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip5.PNG)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip6.PNG)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip7.PNG)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip8.PNG)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip9.PNG)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip10.PNG)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip11.png)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip12.PNG)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip13.PNG)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip14.PNG)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip16.PNG)
