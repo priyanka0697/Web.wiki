@@ -46,9 +46,9 @@ Application will open browser to http://localhost:3000/ where you can view page
 
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip8.PNG)
 
-![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip9.PNG)
-
 ## OUTPUT SCREENSHOTS:
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip9.PNG)
 
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-priyanka0697/blob/main/ICP7/Snips/Snip10.PNG)
 
