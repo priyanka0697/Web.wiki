@@ -26,3 +26,21 @@ Create a Medical AssistantApplication in the following steps.
 
 * Then the user clicks on the mic button to say, "My name is" +. Also, show the name on the screen When the assistant asks for the user name the user need to reply back with his name by using the mic button. And also the name of the user is extracted from the user's reply and saved it as editor level. And the user name is displayed on the screen.
 
+## CODE SCREENSHOTS:
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP13-priyanka0697/blob/main/Mo/Snips/Snip5.PNG)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP13-priyanka0697/blob/main/Mo/Snips/Snip6.PNG)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP13-priyanka0697/blob/main/Mo/Snips/Snip7.PNG)
+
+## OUTPUT SCREENSHOTS
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP13-priyanka0697/blob/main/Mo/Snips/Snip1.jpg)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP13-priyanka0697/blob/main/Mo/Snips/Snip2.jpg)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP13-priyanka0697/blob/main/Mo/Snips/Snip3.jpg)
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP13-priyanka0697/blob/main/Mo/Snips/Snip4.jpg)
+
