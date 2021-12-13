@@ -16,17 +16,17 @@ Calendar View
 1. Create a calendar event 4. Generate signed APK for the source code
 
 ## Source Code:
-* When user selects any date in calendar, selected date will be shown at top of page.
+* When a user selects a date from the calendar, that date is shown at the top of the page.
 
-* Below the calendar some fields are given to create event.
+* A few fields are provided below the calendar to help you establish an event.
 
-* If user clicks on add event without filling details then error message is thrown.
+* If the user clicks on add event without filling in the required information, an error notice is displayed.
 
-* After filling all details it takes to calendar page with populating details given.
+* After filling out all of the details, it takes you to a calendar page where you can populate the details.
 
 * We can adjust time and guests over there.
 
-* once we save the event then it asks to send event to guests or not upon clicking send notification is shown with event name and time as well as calendar page with event details are shown.
+* After we save the event, it asks if we want to send it to guests or not. If we choose to send it to visitors, a notification with the event name and time, as well as a calendar page with event details, appears.
 
 * All working code and output screenshots are attached below.
 
